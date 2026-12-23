@@ -26,7 +26,7 @@
      "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/vad-silero/silero_vad.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/vad-silero/silero_vad.onnx.000",
        "size": 643854
       }
      ]
@@ -75,7 +75,7 @@
      "sha256": "e0db705e94ec35d803b1df4f40cda23d064e1142977c80ab288430b109777a9d",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-zipformer-ru/encoder.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-zipformer-ru/encoder.int8.onnx.000",
        "size": 26214060
       }
      ]
@@ -86,7 +86,7 @@
      "sha256": "89b3088a9e20e1ef7f2e85ce1a3478afe6a9c4ac57369cabcc4beb8e95328ea0",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-zipformer-ru/decoder.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-zipformer-ru/decoder.onnx.000",
        "size": 2093080
       }
      ]
@@ -97,7 +97,7 @@
      "sha256": "b55784b071ab7512eab4c7c44e4f5478284ef33c83562cc6a249b972515a31e5",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-zipformer-ru/joiner.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-zipformer-ru/joiner.int8.onnx.000",
        "size": 259417
       }
      ]
@@ -108,7 +108,7 @@
      "sha256": "93bbbc0bae6b78c0bbb743d4aa9fded3bb5ff3aac5f0200e3a769a5a05e0fdf6",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-zipformer-ru/tokens.txt.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-zipformer-ru/tokens.txt.000",
        "size": 6388
       }
      ]
@@ -172,11 +172,11 @@
      "sha256": "52e89e5cbf486f7458721aadddb4d3afa73a2e85bac682eb267cfa710171baa3",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-fastconformer-10/encoder.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-fastconformer-10/encoder.int8.onnx.000",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-fastconformer-10/encoder.int8.onnx.001",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-fastconformer-10/encoder.int8.onnx.001",
        "size": 36113588
       }
      ]
@@ -187,7 +187,7 @@
      "sha256": "536e0615000300f74bb025d9edfe30d8eade69c850ca9b86c63accf0b7ed1be1",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-fastconformer-10/decoder.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-fastconformer-10/decoder.int8.onnx.000",
        "size": 4938903
       }
      ]
@@ -198,7 +198,7 @@
      "sha256": "7c166500bfa503a26a0e8ac7245da12be07298a92aa5a4b565a334ee6109d166",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-fastconformer-10/joiner.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-fastconformer-10/joiner.int8.onnx.000",
        "size": 2397368
       }
      ]
@@ -209,7 +209,7 @@
      "sha256": "bc7068b51c00a995dd9562385768b45a9f8ca41fffa5cb11137bdbcc04e7f6f0",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-fastconformer-10/tokens.txt.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-fastconformer-10/tokens.txt.000",
        "size": 24057
       }
      ]
@@ -288,31 +288,31 @@
      "sha256": "269c3819b33395c9a85b68afa6378d76cb52ccb2f38cb9e657285c23e0a1ebe8",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-parakeet-v3/encoder.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-parakeet-v3/encoder.int8.onnx.000",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-parakeet-v3/encoder.int8.onnx.001",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-parakeet-v3/encoder.int8.onnx.001",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-parakeet-v3/encoder.int8.onnx.002",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-parakeet-v3/encoder.int8.onnx.002",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-parakeet-v3/encoder.int8.onnx.003",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-parakeet-v3/encoder.int8.onnx.003",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-parakeet-v3/encoder.int8.onnx.004",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-parakeet-v3/encoder.int8.onnx.004",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-parakeet-v3/encoder.int8.onnx.005",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-parakeet-v3/encoder.int8.onnx.005",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-parakeet-v3/encoder.int8.onnx.006",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-parakeet-v3/encoder.int8.onnx.006",
        "size": 83312901
       }
      ]
@@ -323,7 +323,7 @@
      "sha256": "0222a86147299d4dee90edf95b6d13827edb42ad8b7c9cf0b2582f030937c0b5",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-parakeet-v3/decoder.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-parakeet-v3/decoder.int8.onnx.000",
        "size": 11845274
       }
      ]
@@ -334,7 +334,7 @@
      "sha256": "cbd02f3696e9944970111fb439d9c3fd365a80374565f13f2b9c7007d253fc98",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-parakeet-v3/joiner.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-parakeet-v3/joiner.int8.onnx.000",
        "size": 6355277
       }
      ]
@@ -345,7 +345,7 @@
      "sha256": "d58544679ea4bc6ac563d1f545eb7d474bd6cfa467f0a6e2c1dc1c7d37e3c35d",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-parakeet-v3/tokens.txt.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-parakeet-v3/tokens.txt.000",
        "size": 93939
       }
      ]
@@ -501,7 +501,7 @@
      "sha256": "d24fb083ae3b1041fc24e97971d60e280c9342201fbb67b0ab428a8b4a51a434",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-whisper-tiny/tiny-encoder.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-whisper-tiny/tiny-encoder.int8.onnx.000",
        "size": 12937772
       }
      ]
@@ -512,7 +512,7 @@
      "sha256": "d2fece8dd42771f1df975c6c0445770d0c292bf7547c2cae04a6c0cc57540925",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-whisper-tiny/tiny-decoder.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-whisper-tiny/tiny-decoder.int8.onnx.000",
        "size": 89855401
       }
      ]
@@ -523,7 +523,7 @@
      "sha256": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-whisper-tiny/tiny-tokens.txt.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-whisper-tiny/tiny-tokens.txt.000",
        "size": 816730
       }
      ]
@@ -679,7 +679,7 @@
      "sha256": "0b8fb1304b6109976038efff5ace81720e00386f3ff6b54ee8c75291ca0a1e11",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-whisper-base/base-encoder.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-whisper-base/base-encoder.int8.onnx.000",
        "size": 29120534
       }
      ]
@@ -690,11 +690,11 @@
      "sha256": "9759d217388a01b3a4c7c15533201067b48ae819c4daafc8624e64b9409dc02d",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-whisper-base/base-decoder.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-whisper-base/base-decoder.int8.onnx.000",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-whisper-base/base-decoder.int8.onnx.001",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-whisper-base/base-decoder.int8.onnx.001",
        "size": 35672026
       }
      ]
@@ -705,7 +705,7 @@
      "sha256": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-whisper-base/base-tokens.txt.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-whisper-base/base-tokens.txt.000",
        "size": 816730
       }
      ]
@@ -861,11 +861,11 @@
      "sha256": "4cbe7b22fa9026b843b60a68640c747de05bafb1a11b57edc0e66c232d9f33a9",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-whisper-small/small-encoder.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-whisper-small/small-encoder.int8.onnx.000",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-whisper-small/small-encoder.int8.onnx.001",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-whisper-small/small-encoder.int8.onnx.001",
        "size": 17442483
       }
      ]
@@ -876,15 +876,15 @@
      "sha256": "acad50b5c782696e91b55914cc5ab4f756f1532f76e22aa6fc615f39fb69a8ee",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-whisper-small/small-decoder.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-whisper-small/small-decoder.int8.onnx.000",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-whisper-small/small-decoder.int8.onnx.001",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-whisper-small/small-decoder.int8.onnx.001",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-whisper-small/small-decoder.int8.onnx.002",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-whisper-small/small-decoder.int8.onnx.002",
        "size": 72226114
       }
      ]
@@ -895,7 +895,7 @@
      "sha256": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-whisper-small/small-tokens.txt.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-whisper-small/small-tokens.txt.000",
        "size": 816730
       }
      ]
@@ -1077,19 +1077,19 @@
      "sha256": "e7c4e54ee4c4c47829cc6667d5d00ed8ea7bef1dcfeef0fce766f77752a2726c",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-omnilingual/model.int8.onnx.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-omnilingual/model.int8.onnx.000",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-omnilingual/model.int8.onnx.001",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-omnilingual/model.int8.onnx.001",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-omnilingual/model.int8.onnx.002",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-omnilingual/model.int8.onnx.002",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-omnilingual/model.int8.onnx.003",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-omnilingual/model.int8.onnx.003",
        "size": 80352120
       }
      ]
@@ -1100,7 +1100,7 @@
      "sha256": "a7a044c52cb29cbe8b0dc1953e92cefd4ca16b0ed968177b6beab21f9a7d0b31",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/asr-omnilingual/tokens.txt.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/asr-omnilingual/tokens.txt.000",
        "size": 86423
       }
      ]
@@ -1130,11 +1130,11 @@
      "sha256": "b5020cc44ed0e91ace9b85f2268fd735361a15158b0a45065194e3c57e505dde",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/semantic-siglip2-b32/image.tflite.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/semantic-siglip2-b32/image.tflite.000",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/semantic-siglip2-b32/image.tflite.001",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/semantic-siglip2-b32/image.tflite.001",
        "size": 798008
       }
      ]
@@ -1145,7 +1145,7 @@
      "sha256": "ccc3ebcf39d023b467237fc343d6b91b1bbfca8769261b203e23f1b0af8b3792",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/semantic-siglip2-b32/text.tflite.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/semantic-siglip2-b32/text.tflite.000",
        "size": 87403160
       }
      ]
@@ -1156,15 +1156,15 @@
      "sha256": "f6959ee87d688a3231c2a289e9e172b4fcc39fb5fdb12d4851210048a1ff629d",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/semantic-siglip2-b32/embed.vemb.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/semantic-siglip2-b32/embed.vemb.000",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/semantic-siglip2-b32/embed.vemb.001",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/semantic-siglip2-b32/embed.vemb.001",
        "size": 95000000
       },
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/semantic-siglip2-b32/embed.vemb.002",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/semantic-siglip2-b32/embed.vemb.002",
        "size": 7632016
       }
      ]
@@ -1175,7 +1175,7 @@
      "sha256": "4d42768f64bab5593e81eb8089d392845e05aa7b134a4301fcf7110259ed9bcd",
      "parts": [
       {
-       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/packs-2026.12.24/packs/semantic-siglip2-b32/tokenizer.vtok.000",
+       "url": "https://raw.githubusercontent.com/drakadenis08-del/velora-models/0eda5d7957dd2707226b0f6038aff7188ae52928/packs/semantic-siglip2-b32/tokenizer.vtok.000",
        "size": 3723925
       }
      ]
